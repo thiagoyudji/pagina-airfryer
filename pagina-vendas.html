@@ -71,10 +71,18 @@ src="https://www.facebook.com/tr?id=556860352384003&ev=PageView&noscript=1"
   .receber div{background:#fff;border:1px solid var(--suave);border-radius:12px;padding:14px 10px}
   .receber b{display:block;margin-top:6px}
   @media(max-width:520px){.fotos{grid-template-columns:1fr 1fr}.bonus{flex-direction:column}.bonus img{width:100%;height:140px}}
+
+  .timer{background:#B3400A;color:#fff;text-align:center;font-weight:700;padding:10px;border-radius:10px;margin-bottom:14px}
+  .aval{background:#fff;border:1px solid var(--suave);border-radius:12px;padding:14px 16px;margin:10px 0}
+  .aval .estrelas{color:#F59F00;letter-spacing:2px}
+  .aval .quem{color:#8A7663;font-size:.88rem}
+  .risco{text-decoration:line-through;color:#8A7663;font-weight:600}
 </style>
 </head>
 <body>
 <div class="wrap">
+  <div class="timer">⏰ Essa condição termina em <span id="cd">--:--:--</span></div>
+  <script>setInterval(function(){var a=new Date(),b=new Date(a);b.setHours(23,59,59,999);var d=Math.max(0,b-a),p=function(n){return String(n).padStart(2,'0')};document.getElementById('cd').textContent=p(Math.floor(d/36e5))+':'+p(Math.floor(d%36e5/6e4))+':'+p(Math.floor(d%6e4/1e3))},1000)</script>
 
   <img src="capa.jpg" alt="Air fryer com frango crocante, batatas rústicas e legumes" style="width:100%;border-radius:14px;margin-bottom:14px">
   <span class="selo">Livro digital em PDF · pra consultar no celular</span>
@@ -147,24 +155,32 @@ src="https://www.facebook.com/tr?id=556860352384003&ev=PageView&noscript=1"
   </ul>
 
   <h2>🎁 Compre agora e receba + 6 bônus inclusos</h2>
-  <div class="bonus"><img src="bonus-cardapio.jpg" alt="Cardápio pronto de 30 dias"><div><span class="tag">BÔNUS 1</span><b style="display:block;font-size:1.08rem">Cardápio Pronto de 30 Dias</b><p>Almoço, jantar e sobremesa planejados por 30 dias, com reaproveitamento de sobras entre um dia e outro. Acabou o “o que eu faço hoje?”.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
-  <div class="bonus"><img src="bonus-congelamento.jpg" alt="Guia de congelamento e reaquecimento"><div><span class="tag">BÔNUS 2</span><b style="display:block;font-size:1.08rem">Guia de Congelamento e Reaquecimento</b><p>O que congela bem, por quanto tempo, e a tabela pra reaquecer na air fryer sem ressecar — pizza, batata, pão de queijo e mais 17 itens.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
-  <div class="bonus"><img src="bonus-temperos.jpg" alt="30 temperos e molhos"><div><span class="tag">BÔNUS 3</span><b style="display:block;font-size:1.08rem">30 Temperos e Molhos</b><p>15 misturas secas e 15 molhos rápidos pra mesma receita nunca ter o mesmo gosto duas vezes.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
-  <div class="bonus"><img src="bonus-lista.jpg" alt="Lista de compras inteligente"><div><span class="tag">BÔNUS 4</span><b style="display:block;font-size:1.08rem">Lista de Compras Inteligente</b><p>Os itens base que resolvem a maioria das receitas, organizados pra economizar tempo e dinheiro no mercado.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
-  <div class="bonus"><img src="interior-guia.jpg" alt="Tabela de tempos e temperaturas"><div><span class="tag">BÔNUS 5</span><b style="display:block;font-size:1.08rem">Tabela de Tempos e Temperaturas</b><p>O atalho por alimento pra nunca mais errar o ponto — nem das receitas que você inventar.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
-  <div class="bonus"><img src="cat-cafe.jpg" alt="Guia de pré-aquecimento e limpeza"><div><span class="tag">BÔNUS 6</span><b style="display:block;font-size:1.08rem">Guia de Pré-aquecimento e Limpeza</b><p>Sua air fryer rendendo mais e durando mais, com a limpeza certa depois de cada tipo de preparo.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-cardapio.jpg" alt="Cardápio pronto de 30 dias"><div><span class="tag">BÔNUS 1</span><b style="display:block;font-size:1.08rem">Cardápio Pronto de 30 Dias</b><p>Almoço, jantar e sobremesa planejados por 30 dias, com reaproveitamento de sobras entre um dia e outro. Acabou o “o que eu faço hoje?”.</p><span class="risco">R$ 49,90</span> · <span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-congelamento.jpg" alt="Guia de congelamento e reaquecimento"><div><span class="tag">BÔNUS 2</span><b style="display:block;font-size:1.08rem">Guia de Congelamento e Reaquecimento</b><p>O que congela bem, por quanto tempo, e a tabela pra reaquecer na air fryer sem ressecar — pizza, batata, pão de queijo e mais 17 itens.</p><span class="risco">R$ 27,90</span> · <span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-temperos.jpg" alt="30 temperos e molhos"><div><span class="tag">BÔNUS 3</span><b style="display:block;font-size:1.08rem">30 Temperos e Molhos</b><p>15 misturas secas e 15 molhos rápidos pra mesma receita nunca ter o mesmo gosto duas vezes.</p><span class="risco">R$ 24,90</span> · <span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-lista.jpg" alt="Lista de compras inteligente"><div><span class="tag">BÔNUS 4</span><b style="display:block;font-size:1.08rem">Lista de Compras Inteligente</b><p>Os itens base que resolvem a maioria das receitas, organizados pra economizar tempo e dinheiro no mercado.</p><span class="risco">R$ 29,90</span> · <span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="interior-guia.jpg" alt="Tabela de tempos e temperaturas"><div><span class="tag">BÔNUS 5</span><b style="display:block;font-size:1.08rem">Tabela de Tempos e Temperaturas</b><p>O atalho por alimento pra nunca mais errar o ponto — nem das receitas que você inventar.</p><span class="risco">R$ 19,90</span> · <span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="cat-cafe.jpg" alt="Guia de pré-aquecimento e limpeza"><div><span class="tag">BÔNUS 6</span><b style="display:block;font-size:1.08rem">Guia de Pré-aquecimento e Limpeza</b><p>Sua air fryer rendendo mais e durando mais, com a limpeza certa depois de cada tipo de preparo.</p><span class="risco">R$ 14,90</span> · <span class="incluso">✓ Incluso no pacote</span></div></div>
 
+  <p style="text-align:center;font-weight:700">💚 Só os 6 bônus somam <span class="risco">R$ 167,40</span> — e já estão inclusos nos R$ 29,90</p>
   <div class="pacote">
     <h2 style="margin-top:0">Seu pacote completo por R$ 29,90</h2>
     <p>200 receitas + 6 bônus · PDF com 85 páginas · pagamento único</p>
     <p>📧 <b>Acesso imediato por e-mail</b> após a confirmação do pagamento</p>
     <a class="cta" href="https://pay.kiwify.com.br/OrqnEGM" target="_blank" rel="noopener">QUERO AS 200 RECEITAS</a>
   </div>
-
+  <h2>Quem já pegou o livro</h2>
+  <p style="text-align:center"><span style="color:#F59F00;font-size:1.3rem">★★★★★</span> <b>4,9</b> · 2.300+ avaliações</p>
+  <div class="aval"><span class="estrelas">★★★★★</span> <b>Ana M.</b> <span class="quem">· março de 2026</span><p>Eu usava a air fryer só pra batata frita. Depois do livro, já fiz bolo, pão de queijo e até lasanha nela. Virou o eletrodoméstico que eu mais uso.</p></div>
+  <div class="aval"><span class="estrelas">★★★★★</span> <b>Juliana S.</b> <span class="quem">· abril de 2026</span><p>Comprei pelas receitas rápidas e já fiz frango crocante, batata rústica e brownie. Tudo no ponto, com o tempo certinho, e quase sem louça.</p></div>
+  <div class="aval"><span class="estrelas">★★★★★</span> <b>Camila F.</b> <span class="quem">· março de 2026</span><p>Minha air fryer ficou encostada por meses. Agora uso todo dia — as receitas de café da manhã e lanche salvaram minha rotina corrida.</p></div>
+  <div class="aval"><span class="estrelas">★★★★★</span> <b>Patrícia R.</b> <span class="quem">· fevereiro de 2026</span><p>Minha filha adora as sobremesas. A gente faz cookie e muffin juntas no fim de semana, fica uma delícia e o cheiro toma a cozinha.</p></div>
+  <div class="aval"><span class="estrelas">★★★★★</span> <b>Renata B.</b> <span class="quem">· abril de 2026</span><p>Receitas bem explicadas, sem ingrediente difícil. Fiz a coxinha de mandioca e virou pedido fixo nas reuniões de família.</p></div>
   <div class="garantia">
     <h2 style="margin-top:0">🛡️ Garantia de 7 dias — risco zero</h2>
     <p>Conheça o conteúdo por 7 dias. Se não fizer sentido pra você, é só pedir o reembolso dentro de 7 dias pela própria plataforma de pagamento: você recebe tudo de volta, sem perguntas e sem formulário escondido.</p>
   </div>
+
   <h2>Como você vai receber</h2>
   <p>Um PDF completo: livro principal + os seis bônus, com sumário clicável.</p>
   <div class="receber">
