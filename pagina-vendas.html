@@ -47,25 +47,75 @@ src="https://www.facebook.com/tr?id=556860352384003&ev=PageView&noscript=1"
   summary{font-weight:600;cursor:pointer}
   .rodape{font-size:.85rem;color:#8A7663;text-align:center;margin-top:34px}
   @media(max-width:520px){.grade{grid-template-columns:1fr}h1{font-size:1.6rem}}
+  .selos{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0;font-size:.9rem;font-weight:600}
+  .selos span{background:#fff;border:1px solid var(--suave);border-radius:999px;padding:6px 12px}
+  .beneficios{list-style:none;margin:10px 0}
+  .beneficios li{margin:7px 0;font-size:1.02rem}
+  .fotos{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:12px 0}
+  .fotos img{width:100%;height:110px;object-fit:cover;border-radius:10px}
+  .dor{background:#fff;border:1px solid var(--suave);border-radius:12px;overflow:hidden;margin:14px 0}
+  .dor img{width:100%;height:170px;object-fit:cover;display:block}
+  .dor div{padding:14px 16px}
+  .dor b{font-size:1.1rem}
+  .dentro{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+  .dentro img{width:100%;border:1px solid var(--suave);border-radius:10px}
+  .check{list-style:none;margin:10px 0}
+  .check li{margin:7px 0;padding-left:6px}
+  .bonus{background:#fff;border:1px solid var(--suave);border-radius:12px;overflow:hidden;margin:12px 0;display:flex;gap:0}
+  .bonus img{width:130px;min-height:120px;object-fit:cover}
+  .bonus div{padding:12px 14px}
+  .bonus .tag{color:var(--destaque);font-weight:800;font-size:.8rem;letter-spacing:.05em}
+  .bonus .incluso{color:var(--ok);font-weight:700}
+  .pacote{background:var(--suave);border-radius:14px;padding:20px 16px;text-align:center;margin:22px 0}
+  .receber{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0;text-align:center}
+  .receber div{background:#fff;border:1px solid var(--suave);border-radius:12px;padding:14px 10px}
+  .receber b{display:block;margin-top:6px}
+  @media(max-width:520px){.fotos{grid-template-columns:1fr 1fr}.bonus{flex-direction:column}.bonus img{width:100%;height:140px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <img src="capa.jpg" alt="Air fryer com frango crocante, batatas rústicas e legumes" style="width:100%;border-radius:14px;margin-bottom:14px">
-  <span class="selo">PDF + acesso imediato · feito pra air fryer de casa</span>
+  <span class="selo">Livro digital em PDF · pra consultar no celular</span>
   <h1>200 receitas de air fryer com tempo e temperatura prontos — sem ficar testando no escuro</h1>
-  <p class="sub">Frango crocante, batata sequinha, peixe sem cheiro na casa e sobremesa de verdade: cada receita já vem com temperatura, tempo, medidas caseiras e o passo a passo curto. É abrir, temperar e apertar o botão.</p>
+  <p class="sub">Sem ideia do que preparar? Escolha entre 200 receitas com ingredientes, passo a passo curto, tempo e temperatura: frango crocante, batata sequinha, peixe sem cheiro na casa e sobremesa de verdade. É abrir, temperar e apertar o botão.</p>
+  <div class="selos"><span>📧 Acesso imediato por e-mail</span><span>🔒 Compra segura</span><span>🛡️ 7 dias de garantia</span></div>
 
   <div class="preco">
     <div class="valor">R$ 29,90</div>
-    <div class="cond">à vista no Pix ou no cartão · menos que uma pizza pra resolver o jantar do ano inteiro</div>
+    <div class="cond">pagamento único no Pix ou no cartão · menos que uma pizza pra resolver o jantar do ano inteiro</div>
   </div>
-  <!-- CHECKOUT: trocar o href pelo link do produto na Kiwify -->
   <a class="cta" href="https://pay.kiwify.com.br/OrqnEGM" target="_blank" rel="noopener">QUERO AS 200 RECEITAS</a>
-  <p style="text-align:center;font-size:.9rem;color:#5C4A38">Acesso imediato no seu e-mail · Garantia de 7 dias</p>
+  <p style="text-align:center;font-size:.9rem;color:#5C4A38">Acesso imediato no seu e-mail · sem mensalidade</p>
 
-  <h2>O que você recebe</h2>
+  <h2>Benefícios do produto</h2>
+  <ul class="beneficios">
+    <li>🍗 200 receitas na air fryer, doces e salgadas</li>
+    <li>⏱️ Menos tempo na cozinha — a maioria pronta em até 30 minutos</li>
+    <li>📖 Preparo explicado em passos curtos, com medidas caseiras</li>
+    <li>🍳 Café da manhã, almoço, jantar e sobremesas</li>
+    <li>🌡️ Tempo e temperatura certos em cada receita — sem testar no escuro</li>
+    <li>✨ Ideias novas pra todos os dias</li>
+    <li>👨‍👩‍👧 Receitas pra família toda</li>
+    <li>📱 Acesso no celular, no computador ou impresso</li>
+    <li>🧼 Quase nada de louça: é tudo na cesta da air fryer</li>
+  </ul>
+
+  <h2>Veja algumas receitas que você vai aprender</h2>
+  <div class="fotos">
+    <img src="cat-frango.jpg" alt="Frango crocante na air fryer">
+    <img src="cat-legumes.jpg" alt="Legumes dourados na air fryer">
+    <img src="cat-peixes.jpg" alt="Peixe na air fryer">
+    <img src="cat-lanches.jpg" alt="Lanches na air fryer">
+    <img src="cat-carnes.jpg" alt="Carnes na air fryer">
+    <img src="cat-sobremesas.jpg" alt="Sobremesas na air fryer">
+  </div>
+  <div class="dor"><img src="bonus-cardapio.jpg" alt="Refeições organizadas da semana"><div><b>Menos “o que eu faço pra comer hoje?”</b><p>Abra o material, escolha uma receita e siga o preparo. Com opções pra cada refeição e um cardápio pronto de 30 dias, decidir o que vai pra mesa deixa de ser o problema do dia.</p><p><b>Mais ideias. Menos indecisão.</b></p></div></div>
+  <div class="dor"><img src="cat-lanches.jpg" alt="Variedade além da batata frita"><div><b>Sua air fryer vai além da batata frita</b><p>Descubra novas possibilidades pro aparelho que você já tem: carnes, legumes, lanches e sobremesas pra sair das mesmas receitas de sempre.</p><p><b>Mais variedade à mesa.</b></p></div></div>
+  <div class="dor"><img src="bonus-lista.jpg" alt="Ingredientes e lista de compras organizados"><div><b>Mais organização pra semana</b><p>Use a lista de compras inteligente e as orientações de congelamento e reaquecimento pra planejar as refeições e aproveitar melhor o que você comprou.</p><p><b>Planeje hoje. Facilite os próximos dias.</b></p></div></div>
+
+  <h2>200 receitas pra todos os momentos do dia</h2>
   <div class="grade">
     <div class="card"><b>🍗 Frango e aves — 35</b>Coxa crocante, frango a passarinho, sobrecoxa marinada e mais.</div>
     <div class="card"><b>🥩 Carnes e porco — 25</b>Costelinha, bife no ponto, torresmo sequinho e mais.</div>
@@ -76,37 +126,61 @@ src="https://www.facebook.com/tr?id=556860352384003&ev=PageView&noscript=1"
     <div class="card"><b>🍕 Massas, pães e pizzas rápidas — 15</b>Pizza de frigideira adaptada, pão de queijo e mais.</div>
     <div class="card"><b>🍮 Sobremesas — 25</b>Petit gâteau, banana caramelada, brownie e mais.</div>
   </div>
-  <ul>
-    <li><b>Tabela de tempos e temperaturas</b> por alimento — o atalho pra nunca mais errar o ponto</li>
-    <li><b>Guia de pré-aquecimento e limpeza</b> — sua air fryer rendendo mais e durando mais</li>
-    <li><b>Lista de compras inteligente</b> — os itens base que resolvem a maioria das receitas</li>
-    <li>Cada receita com <b>tempo total, temperatura, porções, medidas caseiras, dica de crocância e uma variação</b></li>
+  <p>Cada receita com <b>tempo total, temperatura, porções, medidas caseiras, dica de crocância e uma variação</b>.</p>
+  <h2>Veja o livro por dentro</h2>
+  <div class="dentro">
+    <img src="interior-receita.jpg" alt="Página real de receitas do livro">
+    <img src="interior-guia.jpg" alt="Página real de guia do livro">
+  </div>
+  <p style="font-size:.92rem;color:#5C4A38">Páginas reais do PDF. Fotos nas aberturas de categoria e páginas de receita focadas no passo a passo, com sumário clicável pra ir direto à receita.</p>
+
+  <h2>Esse livro é perfeito pra você que:</h2>
+  <ul class="check">
+    <li>✅ Tem uma air fryer e usa pouco</li>
+    <li>✅ Faz sempre as mesmas receitas</li>
+    <li>✅ Quer cozinhar sem complicação</li>
+    <li>✅ Fica sem ideia do que preparar</li>
+    <li>✅ Busca receitas rápidas pro dia a dia</li>
+    <li>✅ Quer variar sem gastar mais</li>
+    <li>✅ Quer agradar a família toda</li>
+    <li>✅ Quer aproveitar melhor sua air fryer</li>
   </ul>
 
-  <h2>E ainda leva 3 bônus, já inclusos</h2>
-  <div class="passos">
-    <p><b>Bônus 1 — Cardápio Pronto de 30 Dias:</b> almoço, jantar e sobremesa planejados por 30 dias, com reaproveitamento de sobras entre um dia e outro. Acabou o "o que eu faço hoje?".</p>
-    <p><b>Bônus 2 — Guia de Congelamento e Reaquecimento:</b> o que congela bem, por quanto tempo, e a tabela pra reaquecer na air fryer sem ressecar — pizza, batata, pão de queijo e mais 17 itens.</p>
-    <p><b>Bônus 3 — 30 Temperos e Molhos:</b> 15 misturas secas e 15 molhos rápidos pra mesma receita nunca ter o mesmo gosto duas vezes.</p>
-  </div>
+  <h2>🎁 Compre agora e receba + 6 bônus inclusos</h2>
+  <div class="bonus"><img src="bonus-cardapio.jpg" alt="Cardápio pronto de 30 dias"><div><span class="tag">BÔNUS 1</span><b style="display:block;font-size:1.08rem">Cardápio Pronto de 30 Dias</b><p>Almoço, jantar e sobremesa planejados por 30 dias, com reaproveitamento de sobras entre um dia e outro. Acabou o “o que eu faço hoje?”.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-congelamento.jpg" alt="Guia de congelamento e reaquecimento"><div><span class="tag">BÔNUS 2</span><b style="display:block;font-size:1.08rem">Guia de Congelamento e Reaquecimento</b><p>O que congela bem, por quanto tempo, e a tabela pra reaquecer na air fryer sem ressecar — pizza, batata, pão de queijo e mais 17 itens.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-temperos.jpg" alt="30 temperos e molhos"><div><span class="tag">BÔNUS 3</span><b style="display:block;font-size:1.08rem">30 Temperos e Molhos</b><p>15 misturas secas e 15 molhos rápidos pra mesma receita nunca ter o mesmo gosto duas vezes.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="bonus-lista.jpg" alt="Lista de compras inteligente"><div><span class="tag">BÔNUS 4</span><b style="display:block;font-size:1.08rem">Lista de Compras Inteligente</b><p>Os itens base que resolvem a maioria das receitas, organizados pra economizar tempo e dinheiro no mercado.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="interior-guia.jpg" alt="Tabela de tempos e temperaturas"><div><span class="tag">BÔNUS 5</span><b style="display:block;font-size:1.08rem">Tabela de Tempos e Temperaturas</b><p>O atalho por alimento pra nunca mais errar o ponto — nem das receitas que você inventar.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
+  <div class="bonus"><img src="cat-cafe.jpg" alt="Guia de pré-aquecimento e limpeza"><div><span class="tag">BÔNUS 6</span><b style="display:block;font-size:1.08rem">Guia de Pré-aquecimento e Limpeza</b><p>Sua air fryer rendendo mais e durando mais, com a limpeza certa depois de cada tipo de preparo.</p><span class="incluso">✓ Incluso no pacote</span></div></div>
 
-  <h2>Como funciona</h2>
-  <div class="passos">
-    <p><b>1.</b> Você compra em menos de 1 minuto (Pix ou cartão).</p>
-    <p><b>2.</b> O acesso chega no seu e-mail na hora.</p>
-    <p><b>3.</b> Abre no celular ou no PC, escolhe a receita e cozinha — acesso seu pra sempre, sem mensalidade.</p>
+  <div class="pacote">
+    <h2 style="margin-top:0">Seu pacote completo por R$ 29,90</h2>
+    <p>200 receitas + 6 bônus · PDF com 85 páginas · pagamento único</p>
+    <p>📧 <b>Acesso imediato por e-mail</b> após a confirmação do pagamento</p>
+    <a class="cta" href="https://pay.kiwify.com.br/OrqnEGM" target="_blank" rel="noopener">QUERO AS 200 RECEITAS</a>
   </div>
 
   <div class="garantia">
-    <h2 style="margin-top:0">Garantia de 7 dias, sem letra miúda</h2>
-    <p>Se você não gostar, é só pedir o reembolso dentro de 7 dias pela própria plataforma de pagamento. Você recebe tudo de volta, sem perguntas e sem formulário escondido.</p>
+    <h2 style="margin-top:0">🛡️ Garantia de 7 dias — risco zero</h2>
+    <p>Conheça o conteúdo por 7 dias. Se não fizer sentido pra você, é só pedir o reembolso dentro de 7 dias pela própria plataforma de pagamento: você recebe tudo de volta, sem perguntas e sem formulário escondido.</p>
   </div>
+  <h2>Como você vai receber</h2>
+  <p>Um PDF completo: livro principal + os seis bônus, com sumário clicável.</p>
+  <div class="receber">
+    <div>📱<b>No celular</b>Acesse onde estiver</div>
+    <div>💻<b>No computador</b>Tela grande pra cozinhar</div>
+    <div>🖨️<b>Pra imprimir</b>Seu caderno de receitas</div>
+    <div>⚡<b>Envio imediato</b>Após a aprovação do pagamento</div>
+  </div>
+  <a class="cta" href="https://pay.kiwify.com.br/OrqnEGM" target="_blank" rel="noopener">QUERO AS 200 RECEITAS</a>
 
   <h2>Perguntas frequentes</h2>
   <details><summary>Serve pra qualquer modelo de air fryer?</summary><p>Sim. As receitas usam temperaturas e tempos padrão de air fryer doméstica (de 3 a 6 litros). Cada receita avisa quando o tempo pode variar um pouco conforme a potência do seu modelo.</p></details>
   <details><summary>Preciso baixar algum aplicativo?</summary><p>Não. É um PDF organizado que você abre em qualquer celular, tablet ou computador — e pode imprimir as receitas que mais usar.</p></details>
   <details><summary>Como recebo depois de comprar?</summary><p>Na hora, no seu e-mail, pela plataforma de pagamento. Pagou no Pix, liberou.</p></details>
   <details><summary>Sou iniciante na cozinha. Consigo fazer?</summary><p>Consegue. As receitas foram escritas com medidas caseiras (colher, xícara, unidade) e passos curtos, pensando em quem quer comer bem sem complicar.</p></details>
+  <details><summary>Os ingredientes são difíceis de achar?</summary><p>Não. A maior parte das receitas usa ingredientes acessíveis, de mercado comum. O objetivo é facilitar sua vida, não complicar.</p></details>
   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia total: pediu, reembolsou. Simples assim.</p></details>
 
   <div class="preco">
@@ -116,7 +190,6 @@ src="https://www.facebook.com/tr?id=556860352384003&ev=PageView&noscript=1"
   <a class="cta" href="https://pay.kiwify.com.br/OrqnEGM" target="_blank" rel="noopener">QUERO AS 200 RECEITAS</a>
 
   <p class="rodape">Air Fryer Todo Dia · Produto digital em PDF · Os tempos podem variar conforme o modelo e a potência da sua air fryer. Este produto não substitui o manual do fabricante do seu aparelho.</p>
-
 </div>
 </body>
 </html>
