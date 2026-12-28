@@ -1,0 +1,8 @@
+[Unit]
+Description=Vigia de disco da caixa - poda de build cache por gatilho de espaco
+After=docker.service
+Requires=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/opt/infra/vigia-disco-caixa.sh
